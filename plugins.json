@@ -40,6 +40,7 @@
       "name": "orbx.prx",
       "category": "Modding",
       "subcategory": "Mod Loader",
+      "games": ["GTA 5", "CUSA00411", "CUSA00419"]
       "version": "1.4.7",
       "description": "Advanced mod engine supporting DLC activation and file replacement. Compatible with US (CUSA00419) and EU (CUSA00411) regions across updates: 1.00, 1.32, 1.38, 1.46, 1.47, 1.48, 1.49, 1.50, 1.51, 1.52, 1.53, 1.55, and 1.56.",
       "descriptionAr": "محرك تعديلات (Mod Engine) متطور يدعم تفعيل المحتويات الإضافية (DLC) واستبدال الملفات. متوافق مع النسختين الأمريكية (CUSA00419) والأوروبية (CUSA00411) عبر التحديثات التالية: 1.00، 1.32، 1.38، 1.46، 1.47، 1.48، 1.49، 1.50، 1.51، 1.52، 1.53، 1.55، و1.56.",
