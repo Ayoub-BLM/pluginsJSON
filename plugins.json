@@ -2,6 +2,7 @@
   "plugins": [
     {
       "name": "aio_fix_505.prx",
+      "category": "Tools",
       "version": "1.00",
       "description": "It is a custom PS4 homebrew plugin designed for firmware 5.05 to fix and resolve exploit compatibility issues—such as WebKit and PSFree vulnerabilities—ensuring system stability and smoother execution.",
       "descriptionAr": "هو إضافة برمجية مخصصة (homebrew plugin) لجهاز PS4، مصممة للعمل  (firmware)، وتهدف إلى معالجة وحل مشكلات التوافق المتعلقة بالثغرات البرمجية —مثل ثغرات WebKit وPSFree— مما يضمن استقرار النظام وتشغيلًا أكثر سلاسة.",
@@ -13,6 +14,7 @@
     },
     {
       "name": "game_patch.prx",
+      "category": "Tools",
       "version": "1.00",
       "description": "A custom PS4 plugin that automatically reads and applies XML game patches at launch, enabling 60 FPS unlocks and performance tweaks. Patches path: /data/GoldHEN/patches/xml/",
       "descriptionAr": "إضافة مخصصة لجهاز PS4 تقوم تلقائيًا بقراءة وتطبيق ملفات تصحيح XML الخاصة بالألعاب عند التشغيل، مما يتيح فتح ميزات جديدة بمعدل 60 إطارًا في الثانية وتحسين الأداء. مسار ملفات التصحيح: /data/GoldHEN/patches/xml/",
@@ -72,6 +74,8 @@
     },
     {
       "id": "velora-1.2",
+      "category": "Modding",
+      "subcategory": "Mod Menu",
       "name": "Velora.sprx",
       "version": "1.2",
       "description": "Velora is a free mod menu of GTA5 built to bring you excitement, freshness, and protection — updated regularly so there’s always something new to discover. It’s not just a tool; it’s an experience. Compatible with US (CUSA00419) and EU (CUSA00411) regions across update 1.56 ",
@@ -87,6 +91,7 @@
     },
     {
       "name": "gtav_60fps.prx",
+      "category":"Graphics",
       "version": "1.00",
       "description": "A custom plugin for jailbroken PS4 consoles designed to unlock GTA V's default framerate cap and target up to 60 Frames Per Second (60 FPS), delivering significantly smoother performance and gameplay responsiveness.",
       "descriptionAr": "إضافة مخصصة لأجهزة PS4 المعدلة (jailbroken)، صُممت لإلغاء حد معدل الإطارات الافتراضي في لعبة GTA V، مما يتيح الوصول إلى ما يصل إلى 60 إطاراً في الثانية (60 FPS)، ويقدم أداءً أكثر سلاسة واستجابة أفضل أثناء اللعب.",
@@ -100,6 +105,7 @@
     },
     {
       "name": "LSOPlugin.prx",
+      "category":"Online",
       "version": "1.00",
       "description": "To play GTA V Online on a private server, you need to join the Discord server to create an account and obtain your token.In the BlueSphere bot, run /loginToken to get your TOKEN ",
       "descriptionAr": "للعب GTA V Online على خادم خاص، تحتاج إلى الانضمام إلى خادم Discord لإنشاء حساب والحصول على الرمز (Token) الخاص بك. استخدم الأمر /loginToken في بوت BlueSphere للحصول على الرمز (TOKEN).",
@@ -115,6 +121,7 @@
     },
     {
       "name": "afr.prx",
+      "category":"Tools",
       "version": "1.00",
       "description": "An essential PS4 plugin that hooks into the game at startup to dynamically replace and modify game files on the fly, enabling seamless installation of major game mods (such as Souls and Capcom game mods).How to use:To find the original game files, the game must be running, then navigate to:/mnt/sandbox/[Game_CUSA]_00/app0 ;Place the files you want to replace inside your plugin directory path: data/GoldHEN/AFR/[Game_CUSA]/",
       "descriptionAr": "ضافة (Plugin) أساسية لجهاز PS4، تعمل على الارتباط باللعبة عند تشغيلها لاستبدال ملفات اللعبة وتعديلها ديناميكيًا وبشكل فوري، مما يتيح تثبيت تعديلات الألعاب (Mods) الكبيرة -مثل تلك المخصصة لألعاب سلسلة Souls أو ألعاب شركة Capcom- بسلاسة. طريقة الاستخدام: للعثور على ملفات اللعبة الأصلية، يجب تشغيل اللعبة أولاً، ثم الانتقال إلى المسار: /mnt/sandbox/[Game_CUSA]_00/app0؛ بعد ذلك، ضع الملفات التي تود استبدالها داخل مسار مجلد الإضافة الخاص بك: data/GoldHEN/AFR/[Game_CUSA]/",
@@ -126,6 +133,7 @@
     },
     {
       "name": "ElysiumNet.prx",
+      "category":"Online",
       "version": "1.00",
       "description": "A custom PS4 plugin that connects to the Elysium Net private server network. To use it, you need to log in to the website with your account, go to the Dashboard, navigate to Plugin, and check 'our Elysium Code' to get your token.",
       "descriptionAr": "إضافة مخصصة لجهاز PS4 تتيح الاتصال بشبكة خوادم Elysium Net الخاصة. لاستخدامها، عليك تسجيل الدخول إلى الموقع الإلكتروني باستخدام حسابك، ثم التوجه إلى لوحة التحكم (Dashboard)، والانتقال إلى قسم الإضافات (Plugin)، والتحقق من رمز Elysium (Elysium Code) الخاص بك للحصول على الرمز المميز (Token).",
@@ -142,6 +150,7 @@
     },
     {
       "name": "force_1080p_display.prx",
+      "category":"Graphics",
       "version": "1.00",
       "description": "A custom PS4 plugin that forces games to display and output at a fixed 1080p resolution, helping to improve performance and framerate stability in titles with dynamic or higher default resolutions.",
       "descriptionAr": "إضافة مخصصة لجهاز PS4 تجبر الألعاب على العرض والإخراج بدقة ثابتة تبلغ 1080p، مما يساعد في تحسين الأداء واستقرار معدل الإطارات في الألعاب التي تستخدم دقة ديناميكية أو دقة افتراضية أعلى.",
@@ -153,6 +162,7 @@
     },
     {
       "name": "force_30_fps.prx",
+      "category":"Graphics",
       "version": "1.00",
       "description": "A custom PS4 plugin that forces games to run at a locked 30 Frames Per Second (30 FPS) cap, eliminating framerate fluctuations and delivering a smoother, more consistent gameplay experience in demanding titles.",
       "descriptionAr": "إضافة مخصصة لجهاز PS4 تفرض على الألعاب العمل بمعدل ثابت قدره 30 إطاراً في الثانية (30 FPS)، مما يزيل تذبذبات معدل الإطارات ويقدم تجربة لعب أكثر سلاسة واستقراراً في الألعاب التي تتطلب أداءً عالياً.",
@@ -162,6 +172,8 @@
     },
     {
       "name": "RaiDougie-Design.prx",
+      "category": "Modding",
+      "subcategory": "Mod Menu",
       "version": "1.00",
       "description": "A custom GTA V mod menu for jailbroken PS4 consoles featuring an easy-to-use interface. Compatible with US (CUSA00419) and EU (CUSA00411) regions across update 1.65. Works in both Story Mode and Online, but requires the accompanying online files to be installed for online features.",
       "descriptionAr": "مود منيو مخصص للعبة GTA V على أجهزة PS4 المهكرة بواجهة استخدام سهلة. متوافق مع النسختين الأمريكية (CUSA00419) والأوروبية (CUSA00411) على التحديث 1.65. يعمل في وضع القصة والأونلاين، ويحتاج لتثبيت ملفات الأونلاين المرفقة معه لتعمل ميزات الأونلاين بشكل صحيح.",
@@ -173,6 +185,7 @@
     },
     {
       "name": "vcfg16.prx",
+      "category":"Graphics",
       "version": "2.35",
       "description": "vibe coded frame generator: optical-flow frame generation for games on PS4 . The plugin hooks the game's frame submission, builds a motion field between the previous and the current game frame on the GPU, synthesises an in-between image and presents it before the real frame: a 30 fps game is shown at 60 Hz.",
       "descriptionAr": "Vibe Coded Frame Generator: أداة لتوليد الإطارات باستخدام تقنية التدفق البصري  مخصصة لألعاب منصات PS4 التي تستخدم برنامج  . تقوم الإضافة باعتراض عملية إرسال الإطارات الخاصة باللعبة، وتنشئ حقل حركة  بين الإطار السابق والإطار الحالي داخل وحدة معالجة الرسومات (GPU)، ثم تولد صورة بينية  وتعرضها قبل الإطار الأصلي؛ وبذلك تظهر الألعاب التي تعمل بمعدل 30 إطاراً في الثانية (fps) بمعدل 60 إطاراً في الثانية (60 Hz).",
@@ -187,6 +200,8 @@
     },
     {
       "name": "Sheriff-132v106.prx",
+      "category": "Modding",
+      "subcategory": "Mod Menu",
       "version": "1.06",
       "description": "A custom mod menu for Red Dead Redemption 2 (Update 1.32), easily activated in-game by pressing (L1 + Square)",
       "descriptionAr": "مود منيو مخصص للعبة Red Dead Redemption 2 )تحديث 1.32(، يتم تفعيله داخل اللعبة عبر الضغط على )L1 + مربع(",
@@ -198,6 +213,8 @@
     },
     {
       "name": "Sheriff129104.prx",
+      "category": "Modding",
+      "subcategory": "Mod Menu",
       "version": "1.04",
       "description": "A custom mod menu for Red Dead Redemption 2 (Update 1.29), easily activated in-game by pressing (L1 + Square)",
       "descriptionAr": "مود منيو مخصص للعبة Red Dead Redemption 2 )تحديث 1.29(، يتم تفعيله داخل اللعبة عبر الضغط على )L1 + مربع(",
@@ -209,6 +226,8 @@
     },
     {
       "id": "Ozark.sprx1.56",
+      "category": "Modding",
+      "subcategory": "Mod Menu",
       "name": "Ozark.sprx",
       "version": "1.00",
       "description": "GTA V Mod Menu (Update 1.65): Players list (Rank, Cash, Bank, K/D), full settings, network protection, off-radar, outfit protection, passive mode, fast respawn, anti-AFK, and ladder/waypoint fixes.",
@@ -224,6 +243,8 @@
     },
     {
       "id": "Ozark.sprx1.57",
+      "category": "Modding",
+      "subcategory": "Mod Menu",
       "name": "Ozark.sprx",
       "version": "1.4",
       "description": "GTA V Mod Menu (Update 1.67): Players list (Rank, Cash, Bank, K/D), full settings, network protection, off-radar, outfit protection, passive mode, fast respawn, anti-AFK, and ladder/waypoint fixes, work in gta Roben servers Online",
@@ -239,6 +260,8 @@
     },
     {
       "name": "Oxagon_156.prx",
+      "category": "Modding",
+      "subcategory": "Mod Menu",
       "version": "1.0",
       "description": "GTA 5 mod menu for versions 1.56 and 1.53, featuring C++ script execution in the game and other features to discover on your own. As a note, if your update is 1.56, enable Oxagon_156.prx, and if your update is 1.53, enable Oxagon_153.prx",
       "descriptionAr": "مود منيو للعبة GTA5 اصدار 1.56 و 1.53 يتميز بتشغيل سكربتات على اللعبة بلغة C++ و مميزات اخرى اكتشفها بنفسك , وكملاحظة اذا تحديثك 1.56 فعل Oxagon_156.prx واذا تحديثك 1.53 فعل Oxagon_153.prx",
